@@ -41,7 +41,7 @@ public class CapabilitiesConfig {
 		capability.setCapability("app","locators");
 		capability.setCapability("newCommandTimeout", 300);
         try {
-            driver = new AndroidDriver(new URL("http://127.0.0.1:4723/"), capability);
+            driver = new AndroidDriver(new URL("https://"), capability);
         } catch (MalformedURLException e) {
             System.out.println("Invalid Appium server URL");
         }
